@@ -436,8 +436,8 @@ func TestAliasing(t *testing.T) {
 		{"1.2.643.2.2.35.1", "1.2.643.7.1.2.1.1.2"}, // CryptoPro-A == tc26-256-B.
 		{"1.2.643.2.2.35.2", "1.2.643.7.1.2.1.1.3"}, // CryptoPro-B == tc26-256-C.
 		{"1.2.643.2.2.35.3", "1.2.643.7.1.2.1.1.4"}, // CryptoPro-C == tc26-256-D.
-		{"1.2.643.2.2.36.0", "1.2.643.2.2.35.1"},     // CryptoPro-XchA == CryptoPro-A.
-		{"1.2.643.2.2.36.1", "1.2.643.2.2.35.3"},     // CryptoPro-XchB == CryptoPro-C.
+		{"1.2.643.2.2.36.0", "1.2.643.2.2.35.1"},    // CryptoPro-XchA == CryptoPro-A.
+		{"1.2.643.2.2.36.1", "1.2.643.2.2.35.3"},    // CryptoPro-XchB == CryptoPro-C.
 	}
 	for _, p := range pairs {
 		a := mustCurve(t, p[0])
